@@ -27,15 +27,6 @@ main:
 
   - title: "CV"
     url: /cv/
-<<<<<<< HEAD
 
   #- title: "Guide"
   #  url: /markdown/
-=======
-    
-  # - title: "CV"
-  #   url: /cv-json/
-    
-  - title: "Guide"
-    url: /markdown/
->>>>>>> academicpages/master
