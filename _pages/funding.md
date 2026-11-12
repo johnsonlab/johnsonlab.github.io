@@ -47,3 +47,13 @@ author_profile: true
     Project period: 10/01/2023 – 12/01/2026
   </div>
 </div>
+
+<div style="display:flex;align-items:center;gap:1.2em;margin-bottom:1.8em;">
+  <img src="/images/logos/nsf.svg" alt="NSF logo" style="{{ logo_style }}">
+  <div>
+    <strong>National Science Foundation, DMS-Mathematical Biology</strong>, DMS-2325258/2325259<br>
+    “Collaborative Research: Stochasticity in ovarian aging and biotechnologies for menopause delay”<br>
+    Co-P.I.s: Joshua Johnson, Ph.D., and Sean D. Lawley, Ph.D.<br>
+    Project period: 09/01/2023 – 08/28/2026
+  </div>
+</div>
