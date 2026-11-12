@@ -90,6 +90,7 @@ author:
   avatar           : CUAMC_johnsonlab.png #"Josh_ski2017.jpg"
   bio              : "Research laboratory at the CU-Anschutz School of Medicine | DRS | REI | Basic/translational studies of the mammalian ovary"
   location         : "Aurora, CO"
+  location_url     : "https://www.google.com/maps/search/?api=1&query=Building+RC2%2C+Room+P15+3103%2C+Aurora%2C+Colorado+80045"
   employer         : "University of Colorado-AMC"
   employer_url     : "https://www.cuanschutz.edu/"
   googlescholar    : "https://goo.gl/g1eIaJ"
