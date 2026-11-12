@@ -8,6 +8,6 @@ date: 2018-01-26
 location: "Aurora, CO"
 ---
 
-Lecturer for dental students, Spring semester, 2018-present.
+Lecturer for dental students, course DSBS 5508 - Physiology, 2017-2022 and 2025-present.
 
-Lecture **"The Menstrual Cycle,"**
+Lecture **"Hormonal Control of the Menstrual Cycle."**
