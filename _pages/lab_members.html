@@ -18,6 +18,18 @@ author_profile: true
   {% include archive-single.html %}
 {% endif %}{% endfor %}
 
+<h2>Lab photos</h2>
+<div style="display:flex;flex-wrap:wrap;gap:1.5em;">
+  <figure style="flex:1 1 280px;max-width:420px;margin:0;">
+    <img src="{{ base_path }}/images/lab_photos/lauren_maddy_halloween1_2026_web.jpg" alt="Lauren Barrison and Madeleine Shackleford in Halloween costumes in the lab, holding pipettes" style="width:100%;height:auto;">
+    <figcaption>Lauren Barrison and Madeleine Shackleford, Halloween 2026</figcaption>
+  </figure>
+  <figure style="flex:1 1 280px;max-width:420px;margin:0;">
+    <img src="{{ base_path }}/images/lab_photos/lauren_annika_halloween1_2026_web.jpg" alt="Annika Smith and Lauren Barrison showing temporary tattoos" style="width:100%;height:auto;">
+    <figcaption>Annika Smith and Lauren Barrison, Halloween 2026</figcaption>
+  </figure>
+</div>
+
 <h2>Past lab members</h2>
 {% for post in members %}{% if post.status == "past" %}
   {% include archive-single.html %}
