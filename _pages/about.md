@@ -15,11 +15,33 @@ Approximately 1 in 250 women will experience POI prior to age 35, and 1 in 100 p
 
 
 <!--060122-->
-### New Publication(s), January 2024!
+### New Publications, 2024-2026
 
-We have an ongoing collaboration with [Dr. Sean Lawley](https://www.math.utah.edu/~lawley/) of the Department of Mathematics at the University of Utah and [Dr. Jay Emerson](http://www.stat.yale.edu/~jay/) of the Yale University Department of Statistics and Data Science. In exciting news, [a brand-new paper is now available in *Science Advances*](https://www.science.org/doi/10.1126/sciadv.adj4490) where we show that identical modeling conditions of human primordial follicle behavior give rise to both the menopausal transition distribution (menstrual cycles become irregular by 7 days) and the age at natural menopause distribution(menstrual cycles cease) in women.
+We have an ongoing collaboration with [Dr. Sean Lawley](https://www.math.utah.edu/~lawley/) of the Department of Mathematics at the University of Utah and [Dr. Jay Emerson](http://www.stat.yale.edu/~jay/) of the Yale University Department of Statistics and Data Science. Our recent papers modeling human primordial follicle behavior and ovarian aging are:
 
-Another paper where we apply the model to a clinical/translational scenario is under embargo until January 19th...watch this space!
+* [*Science Advances* (2024)](https://www.science.org/doi/10.1126/sciadv.adj4490): "Mathematical recapitulation of the end stages of human ovarian aging." We show that identical modeling conditions of human primordial follicle behavior give rise to both the menopausal transition distribution (menstrual cycles become irregular by 7 days) and the age at natural menopause distribution (menstrual cycles cease) in women.
+* [*American Journal of Obstetrics and Gynecology* (2024)](https://doi.org/10.1016/j.ajog.2023.12.037): "Modeling delay of age of natural menopause with planned tissue cryopreservation and autologous transplantation." Here we apply the model to a clinical/translational scenario.
+* [*Human Reproduction Update* (2025)](https://doi.org/10.1093/humupd/dmaf009): "Modeling the extension of ovarian function after therapeutic targeting of the primordial follicle reserve."
+* [*Bulletin of Mathematical Biology* (2025)](https://doi.org/10.1007/s11538-025-01481-7): "On modeling ovarian aging and menopause timing," with Dr. Nanette Santoro.
+* [*Menopause* (2025)](https://doi.org/10.1097/gme.0000000000002590): "Prolonging youth or prolonging perimenopause? Beware the Monkey's Paw," with Drs. Santoro, Lawley and Sammel.
+
+Other recent publications from our collaborations:
+
+* [*GeroScience* (2025)](https://doi.org/10.1007/s11357-025-01673-y): "Mapping stochasticity in aging processes: from worms to humans" (Hruby et al.).
+* [*Nanomedicine: Nanotechnology, Biology, and Medicine* (2025)](https://doi.org/10.1016/j.nano.2025.102812): "Nanogels conjugated with cell-penetrating peptide as drug delivery vehicle for treating urinary tract infections" (Escobedo et al.), the cover and feature article of the April 2025 issue.
+* [*Fertility & Sterility Reviews* (2024)](https://doi.org/10.1016/j.fertnstert.2024.08.330): "Prospective solutions to ovarian reserve damage during the ovarian tissue cryopreservation and transplantation (OTC/T) procedure" (Mercier, Johnson and Kallen).
+* [*Aging Biology* (2025)](https://doi.org/10.59368/agingbio.20250042): "Bridging physics and aging biology: insights from the first Physics in Aging Biology Workshop" (Unfried et al.).
+* [*Acta Biomaterialia* (2025)](https://doi.org/10.1016/j.actbio.2025.07.003): "Effect of pregnancy, vaginal delivery, postpartum remodeling, and age on the tensile behavior and biochemical composition of the murine ulterosacral ligament (USL)" (Savard et al.).
+* [*BMC Women's Health* (2026)](https://doi.org/10.1186/s12905-026-04273-w): "Evidence of compensatory elastin remodeling in non-prolapsed uterosacral ligaments and its divergence in histopathological subtypes of pelvic organ prolapse" (Orlicky et al.).
+* [*Nature Communications* (2026)](https://doi.org/10.1038/s41467-026-72521-6): "Cathepsin B protease mediates high population density-induced mutagenesis to drive genome evolution and competitive growth" (Yu et al.).
+* [*International Urogynecology Journal* (2026)](https://doi.org/10.1007/s00192-026-06789-z): "Gut microbiome profile and inflammatory response in pelvic organ prolapse: a pilot study" (Hilton et al.).
+
+In press:
+
+* *Frontiers in Microbiology*: "Estradiol enhances urothelial host defense against uropathogenic *Escherichia coli* and reduces recurrent urinary tract infection" (Pereira Beserra et al.).
+* *Nature Reviews Endocrinology*: "The ovarian 'Hallmarks of Aging': unraveling shared mechanisms in reproductive and systemic health decline" (Zhang et al.).
+
+Preprint: ["Comment: The Laissez-Faire Ovary"](https://doi.org/10.5281/zenodo.22025906) (Lawley and Johnson), on Zenodo.
 
 Earlier recent publications in this area are: 1. ["Recapitulating Human Ovarian Aging Using Random Walks" in PeerJ](https://doi.org/10.7717/peerj.13941), 2.  ["Why is there an 'oversupply' of human ovarian follicles in newborn girls?" in Biology of Reproduction](https://academic.oup.com/biolreprod/advance-article-abstract/doi/10.1093/biolre/ioad022/7043190) and 3. ["Slowest first passage times, redundancy, and menopause timing" in the Journal of Mathematical Biology](https://doi.org/10.1007/s00285-023-01921-9). The last of these is very mathematics-intensive, but the paper has some information for the interested reproductive biology audience!
 
