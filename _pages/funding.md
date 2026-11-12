@@ -5,10 +5,10 @@ permalink: /funding/
 author_profile: true
 ---
 
-{% assign logo_style = "height:3.5em;width:auto;flex:0 0 auto;" %}
+{% assign logo_style = "width:5em;height:auto;flex:0 0 5em;" %}
 
 <div style="display:flex;align-items:center;gap:1.2em;margin-bottom:1.8em;">
-  <img src="/images/logos/nih.svg" alt="NIH logo" style="{{ logo_style }}">
+  <img src="/images/logos/nih.png" alt="NIH logo" style="{{ logo_style }}">
   <div>
     <strong>NIH/DPCPSI</strong>, 1OT2ODO42813-01<br>
     “Data-Driven Computational Approaches for Hormone-Regulated Vaginal Tissue Remodeling Across the Lifespan”<br>
@@ -18,7 +18,7 @@ author_profile: true
 </div>
 
 <div style="display:flex;align-items:center;gap:1.2em;margin-bottom:1.8em;">
-  <img src="/images/logos/nih.svg" alt="NIH logo" style="{{ logo_style }}">
+  <img src="/images/logos/nih.png" alt="NIH logo" style="{{ logo_style }}">
   <div>
     <strong>NIH/NICHD</strong>, 1R21HD118658-01A1<br>
     “Protecting the Primordial Reserve in Human Ovarian Cortex”<br>
@@ -28,7 +28,7 @@ author_profile: true
 </div>
 
 <div style="display:flex;align-items:center;gap:1.2em;margin-bottom:1.8em;">
-  <img src="/images/logos/nih.svg" alt="NIH logo" style="{{ logo_style }}">
+  <img src="/images/logos/nih.png" alt="NIH logo" style="{{ logo_style }}">
   <div>
     <strong>NIH/NICHD</strong>, 1R21HD120984-01<br>
     “Linking Genetic Variation to the Continuum of Lifelong Ovarian Function”<br>
