@@ -15,3 +15,8 @@ package-lock.json
 # Ignore the vendor file and bundle for alternative installation
 vendor/
 .bundle/
+# macOS
+.DS_Store
+
+# Private CV source files (not published)
+_cv_source/

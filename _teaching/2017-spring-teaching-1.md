@@ -8,7 +8,7 @@ date: 2017-01-26
 location: "Aurora, CO"
 ---
 
-Lecturer and small group preceptor for medical students, Spring semester, 2017-present.
+Lecturer and small group preceptor for medical students, 2017-2024.
 
 Lecture **"The Menstrual Cycle,"**
 
