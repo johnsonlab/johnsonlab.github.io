@@ -7,6 +7,18 @@ author_profile: true
 
 {% include base_path %}
 
+{% comment %}
+  Ongoing courses (entry text contains "present", e.g. "2017-present") come first,
+  then everything else; both groups are newest-first by date.
+{% endcomment %}
 {% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+  {% if post.content contains "present" %}
+    {% include archive-single.html %}
+  {% endif %}
+{% endfor %}
+
+{% for post in site.teaching reversed %}
+  {% unless post.content contains "present" %}
+    {% include archive-single.html %}
+  {% endunless %}
 {% endfor %}
