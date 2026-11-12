@@ -1,18 +1,9 @@
 ---
 title: "Evelyn Llerena Cari"
-excerpt: "Past lab member Evelyn Llerena Cari <br/><img src='/images/elc2020.jpg'
-style='width:500px;height:430px;'>"
+status: past
+order: 5
+excerpt: "<img src='/images/elc2020.jpg' alt='Evelyn Llerena Cari' style='width:400px;height:auto;'>"
 collection: lab_members
 ---
 
 Johnson Lab alumna and Integrated Physiology Graduate Program Ph.D. Evelyn Llerena Cari.
-
-
-<!---
----
-title: "Evelyn Llerena Cari"
-excerpt: "Evelyn Llerena Cari <br/><img src='/images/Peter_Ka_Sam_Lab_Photo.png'
-style='width:500px;height:628px;'>"
-collection: lab_members
----
---->

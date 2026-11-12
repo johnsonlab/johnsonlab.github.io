@@ -7,7 +7,18 @@ author_profile: true
 
 {% include base_path %}
 
+{% assign members = site.lab_members | sort: "order" %}
 
-{% for post in site.lab_members %}
+{% for post in members %}{% if post.status == "pi" %}
   {% include archive-single.html %}
-{% endfor %}
+{% endif %}{% endfor %}
+
+<h2>Current lab members</h2>
+{% for post in members %}{% if post.status == "current" %}
+  {% include archive-single.html %}
+{% endif %}{% endfor %}
+
+<h2>Past lab members</h2>
+{% for post in members %}{% if post.status == "past" %}
+  {% include archive-single.html %}
+{% endif %}{% endfor %}
