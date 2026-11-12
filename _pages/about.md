@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "Johnson Lab"
+hide_title: true   # keep the title for the browser tab, but don't draw it as the page heading
 excerpt: "About me"
 author_profile: true
 redirect_from:
