@@ -17,3 +17,6 @@ vendor/
 .bundle/
 # macOS
 .DS_Store
+
+# Private CV source files (not published)
+_cv_source/
