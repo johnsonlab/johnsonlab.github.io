@@ -1,14 +1,12 @@
-{% if site.analytics.provider and page.analytics != false %}
-
-{% case site.analytics.provider %}
-{% when "google" %}
-  {% include /analytics-providers/google.html %}
-{% when "google-universal" %}
-  {% include /analytics-providers/google-universal.html %}
-{% when "google-analytics-4" %}
-  {% include /analytics-providers/google-analytics-4.html %}
-{% when "custom" %}
-  {% include /analytics-providers/custom.html %}
-{% endcase %}
-
+{% comment %}
+  Google Analytics 4 is limited on purpose:
+    - only on the published site (JEKYLL_ENV=production, which GitHub Pages sets),
+      so local `jekyll serve` previews and livereload never report page views;
+    - only for the home page, the publications page, and blog posts.
+  Any page can also opt out with `analytics: false` in its front matter.
+{% endcomment %}
+{% if jekyll.environment == "production" and site.analytics.provider == "google-analytics-4" and page.analytics != false %}
+  {% if page.url == "/" or page.url == "/publications/" or page.collection == "posts" %}
+    {% include /analytics-providers/google-analytics-4.html %}
+  {% endif %}
 {% endif %}
