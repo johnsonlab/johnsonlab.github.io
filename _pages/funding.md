@@ -13,7 +13,6 @@ author_profile: true
     <strong>NIH/DPCPSI</strong>, 1OT2ODO42813-01<br>
     “Data-Driven Computational Approaches for Hormone-Regulated Vaginal Tissue Remodeling Across the Lifespan”<br>
     P.I.: Rafaella De Vita, Ph.D., Virginia Tech University. Site PI: Joshua Johnson, Ph.D.<br>
-    Total costs for project period: $9,200,000<br>
     Project period: 09/14/2026 – 09/13/2029
   </div>
 </div>
