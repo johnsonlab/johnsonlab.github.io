@@ -1,6 +1,6 @@
 var addressPoints = [
   [
-    "Crime Scene Ovary: Forensic Evaluation of the Mammalian Ovarian Follicle.<br />Center for Reproductive Biology, Washington State University and the University of Idaho.; Pullman, WA (2015)",
+    "Crime Scene Ovary: Forensic Evaluation of the Mammalian Ovarian Follicle.<br />Center for Reproductive Biology, Washington State University and the University of Idaho.; Pullman, WA, USA (2015)",
     46.7295818,
     -117.1799363
   ],
@@ -10,7 +10,7 @@ var addressPoints = [
     9.1896346
   ],
   [
-    "In Vitro Derived Oocytes<br />Expert Working Group on IVDOs, OvaScience, Inc.; Boston, Massachusetts, USA (2016)",
+    "In Vitro Derived Oocytes<br />Expert Working Group on IVDOs, OvaScience, Inc.; Boston, MA, USA (2016)",
     42.3588336,
     -71.0578303
   ],
@@ -20,17 +20,17 @@ var addressPoints = [
     -82.3589631
   ],
   [
-    "Primordial Follicle Growth Activation<br />UC-Denver, Department of Obstetrics and Gynecology; Aurora, CO (2017)",
+    "Primordial Follicle Growth Activation<br />UC-Denver, Department of Obstetrics and Gynecology; Aurora, CO, USA (2017)",
     39.7401441,
     -104.8733376
   ],
   [
-    "Fragile X Primary Ovarian Insufficiency<br />University of Edinburgh; Edinburgh, Scotland, U.K (2017)",
+    "Fragile X Primary Ovarian Insufficiency<br />University of Edinburgh; Edinburgh, Scotland, UK (2017)",
     55.9533456,
     -3.1883749
   ],
   [
-    "Physiological Compromise in Carriers of The Fragile X Premutation: Lessons from the Ovary<br />University of Colorado-Denver; Denver, Colorado, U.S.A (2017)",
+    "Physiological Compromise in Carriers of The Fragile X Premutation: Lessons from the Ovary<br />University of Colorado-Denver; Denver, CO, USA (2017)",
     39.7392364,
     -104.984862
   ],
