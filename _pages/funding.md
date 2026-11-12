@@ -23,7 +23,7 @@ author_profile: true
     <strong>NIH/NICHD</strong>, 1R21HD118658-01A1<br>
     “Protecting the Primordial Reserve in Human Ovarian Cortex”<br>
     P.I.: Joshua Johnson, Ph.D.; So-Youn Kim, Ph.D., Co-PI<br>
-    Project period: 11/01/2025 – 10/31/2027
+    Project period: 08/01/2026 – 07/31/2028
   </div>
 </div>
 
@@ -33,7 +33,7 @@ author_profile: true
     <strong>NIH/NICHD</strong>, 1R21HD120984-01<br>
     “Linking Genetic Variation to the Continuum of Lifelong Ovarian Function”<br>
     P.I.: Elizabeth Bonney, M.D., Ph.D.; Joshua Johnson, Ph.D., and Amanda Kallen, M.D., Co-PIs<br>
-    Project period: 11/01/2025 – 10/31/2027
+    Project period: 07/01/2026 – 06/30/2028
   </div>
 </div>
 
