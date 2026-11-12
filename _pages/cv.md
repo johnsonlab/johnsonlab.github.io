@@ -11,7 +11,6 @@ redirect_from:
 
 Education
 ======
-<<<<<<< HEAD
 * B.S. in Natural Sciences, University of Wisconsin-Madison, 1995
 * Ph.D in Biology, Arizona State University, 2002
 * Postdoctoral Fellowship, Massachusetts General Hospital/Harvard Medical School, Vincent Center for Reproductive Biology, 2002 - 2005
@@ -29,30 +28,6 @@ Work experience
   * Division of Reproductive Endocrinology and Division of Reproductive Sciences
 
 Interests
-=======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
-
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
->>>>>>> academicpages/master
 ======
 * Reproductive biology and genetics
 * Mammalian and insect ovarian physiology
