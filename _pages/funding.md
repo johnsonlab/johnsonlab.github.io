@@ -7,7 +7,7 @@ author_profile: true
 
 {% assign logo_style = "width:5em;height:auto;flex:0 0 5em;" %}
 
-<div style="display:flex;align-items:center;gap:1.2em;margin-bottom:1.8em;">
+<div style="display:flex;align-items:center;gap:1.2em;margin-top:1cm;margin-bottom:1.8em;">
   <img src="/images/logos/nih.png" alt="NIH logo" style="{{ logo_style }}">
   <div>
     <strong>NIH/DPCPSI</strong>, 1OT2ODO42813-01<br>
