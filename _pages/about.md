@@ -9,6 +9,8 @@ redirect_from:
   - /about.html
 ---
 
+<h1 class="page__title">Understanding Ovarian Function over the Life Course</h1>
+
 Our laboratory is part of the Division of Reproductive Sciences and the Division of Reproductive Endocrinology within the Department of Obstetrics and Gynecology at the University of Colorado Anschutz Medical Campus in Aurora, Colorado. Our overall goal is to improve the health and well-being of women. In one central project, we are investigating mechanisms that lead to accelerated female reproductive aging, which can manifest when ovarian function ceases early in life relative to the expected time of menopause. Our group is focused on mechanisms that control primordial follicle growth activation (PFGA). The reason for this focus is that the rate of loss of the primordial reserve of follicles determines whether a woman will experience a 'normal' duration of ovarian function, or instead, face primary ovarian insufficiency (POI) where ovarian function ceases before the age of 40.
 
 Approximately 1 in 250 women will experience POI prior to age 35, and 1 in 100 prior to age 40, An additional 5% of women experience ovarian failure between 40 and 45 years, outside the definition of POI. In combination, the cost of POI to individuals and to society is extraordinarily high. If afflicted with POI, women can face decades of increased risk for these problems of aging and their treatment limitations. Further characterizing the mechanism(s) that drive PFGA and thus ovarian aging will fill major gaps in our understanding of this critical biological process. This may lead to future interventions to slow ovarian aging and improve the health of women.
