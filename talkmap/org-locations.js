@@ -130,7 +130,7 @@ var addressPoints = [
     -122.674194
   ],
   [
-    "The Genetics of Ovarian Aging: Developing a Clearer Picture.<br />University of Colorado Human Molecular Genetics and Genomics Program Seminar Series; Aurora, CO, USA (2024)",
+    "The Genetics of Ovarian Aging: Developing a Clearer Picture.<br />University of Colorado Human Medical Genetics and Genomics Program Seminar Series; Aurora, CO, USA (2024)",
     39.7401441,
     -104.8733376
   ],
@@ -155,7 +155,7 @@ var addressPoints = [
     -122.1598465
   ],
   [
-    "Determination of the Timing of the Menopausal Transition and Menopause.<br />CU Anschutz School of Medicine, Department of Obstetrics and Gynecology Grand Rounds; Aurora, CO, USA (2024)",
+    "Determination of the Timing of the Menopausal Transition and Menopause.<br />CU-Anschutz School of Medicine, Department of Obstetrics and Gynecology Grand Rounds; Aurora, CO, USA (2024)",
     39.7401441,
     -104.8733376
   ],

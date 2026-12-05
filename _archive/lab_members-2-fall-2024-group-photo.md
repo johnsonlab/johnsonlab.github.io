@@ -5,5 +5,5 @@ style='width:750px;height:500px;'>"
 collection: lab_members
 ---
 
-Dr. Johnson and Human Molecular Genetics and Genomics Program graduate students Annika Smith (left) and Kayla Medina (right).
+Dr. Johnson and Human Medical Genetics and Genomics Program graduate students Annika Smith (left) and Kayla Medina (right).
 

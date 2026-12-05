@@ -21,8 +21,8 @@ Education
 
 Professional appointments
 ======
-* 2024-present, Associate Professor, University of Colorado-AMC, Denver, CO
-* 2016-2024, Assistant Professor, University of Colorado-AMC, Denver, CO
+* 2024-present, Associate Professor, CU-Anschutz, Aurora, CO
+* 2016-2024, Assistant Professor, CU-Anschutz, Aurora, CO
 * 2014-2015, Embryologist/Andrologist, Yale Reproductive Medicine, New Haven, CT
 * 2013-2016, Research Scientist, Yale School of Medicine, New Haven, CT
 * 2005-2013, Assistant Professor (Tenure Track), Yale School of Medicine, New Haven, CT
@@ -71,7 +71,7 @@ Service and leadership
 * Fellowship Research Director, Division of Urogynecology and Pelvic Floor Reconstructive Surgery, Department of Obstetrics and Gynecology, CU-Anschutz, March 2020-present
 * Human Medical Genetics and Genomics Graduate Program, CU-Anschutz: Honor Code Committee (October 2024-present); Admissions Committee (November 2025-March 2026)
 * Rocky Mountain Reproductive Sciences Symposium Planning Committee, CU-Anschutz/Colorado State University, September 2026-present
-* Ph.D. thesis committees, CU-Anschutz: Jay Pavelka (Integrated Physiology, 2025-present); Samantha Lopez-Alvarez (Human Molecular Genetics and Genomics, 2026-present); Obed Nyarko (Integrated Physiology, 2024-2026)
+* Ph.D. thesis committees, CU-Anschutz: Jay Pavelka (Integrated Physiology, 2025-present); Samantha Lopez-Alvarez (Human Medical Genetics and Genomics, 2026-present); Obed Nyarko (Integrated Physiology, 2024-2026)
 * External Ph.D. thesis examiner: Monica Moore, University of South Florida (July 2025); Nicholas James Anderson, University of Otago (2026)
 
 **Review groups and grant study sections**

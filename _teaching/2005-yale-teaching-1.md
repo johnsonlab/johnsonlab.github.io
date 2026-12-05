@@ -9,6 +9,3 @@ location: "New Haven, CT"
 ---
 
 Provided Lectures titled **"Gamete Biology"** and **"Stem Cell Biology and Reproductive Cloning"**, yearly, 2005-2016.
-
-
-[Course Website](http://mcdb.yale.edu/courses/mcdb-240-biology-reproduction)
