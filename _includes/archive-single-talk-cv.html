@@ -33,8 +33,9 @@
         {{ title }}
       {% endif %}
     </h3>
+    {% assign talk_upcoming = false %}{% assign today_s = site.time | date: '%Y-%m-%d' %}{% assign talk_s = post.date | date: '%Y-%m-%d' %}{% if talk_s >= today_s %}{% assign talk_upcoming = true %}{% endif %}
     {% if post.date %}<p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {{ post.date | date: '%B %d, %Y' }}</p>{% endif %}
-    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{post.type}} at {{ post.venue }},  {{post.location}}</p>{% endif %}
+    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{post.type}}{% if talk_upcoming %} (upcoming){% endif %} at {{ post.venue }},  {{post.location}}</p>{% endif %}
     </li>
   </article>
 </div>

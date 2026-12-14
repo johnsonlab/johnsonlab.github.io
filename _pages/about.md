@@ -18,6 +18,8 @@ redirect_from:
 
 <hr style="border:0;border-top:1px solid #ccc;margin:0.75em 0 1.5em 0;">
 
+<div style="text-align:center;">{% include news-latest.html %}</div>
+
 <p style="text-align:center;font-weight:bold;"><a href="{{ '/publications/' | relative_url }}#whats-new">CHECK OUT WHAT'S NEW</a></p>
 
 Our laboratory is part of the [Division of Reproductive Sciences](https://medschool.cuanschutz.edu/ob-gyn/divisions/division-of-reproductive-sciences) and the [Division of Reproductive Endocrinology](https://medschool.cuanschutz.edu/ob-gyn/divisions/division-of-reproductive-endocrinology-and-infertility) within the [Department of Obstetrics and Gynecology](https://medschool.cuanschutz.edu/ob-gyn) at the [University of Colorado Anschutz Medical Campus](https://www.cuanschutz.edu/) in Aurora, Colorado. Our overall goal is to improve the health and well-being of women. In one central project, we are investigating mechanisms that lead to accelerated female reproductive aging, which can manifest when ovarian function ceases early in life relative to the expected time of menopause. Our group is focused on mechanisms that control primordial follicle growth activation (PFGA). The reason for this focus is that the rate of loss of the primordial reserve of follicles determines whether a woman will experience a 'normal' duration of ovarian function, or instead, face [premature ovarian insufficiency (POI)](https://www.reproductivefacts.org/browse-all-topics/poi-topic/) where ovarian function ceases before the age of 40.

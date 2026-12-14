@@ -1,0 +1,8 @@
+# "Up to the Minute" news. Newest item FIRST. The first item is shown as the
+# highlighted "Up to the Minute" block at the top of What's New (and as a
+# banner on the front page); the next 9 appear beneath it. Older items drop off.
+# Text is Markdown (links allowed). Keep dates as YYYY-MM-DD.
+- date: 2026-12-07
+  text: "Josh presented \"The Ovarian Reserve of Primordial Follicles\" in the Rutgers University Department of Genetics Seminar Series."
+- date: 2026-11-28
+  text: "New [bioRxiv preprint](https://doi.org/10.64898/2026.11.21.768290): doubly exponential decay of the ovarian reserve and aging milestones, with Dr. Sean Lawley."

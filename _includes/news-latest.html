@@ -1,0 +1,2 @@
+{% assign latest = site.data.news | first %}
+{% if latest %}<p class="news-latest"><strong>Up to the Minute</strong> ({{ latest.date | date: "%B %-d, %Y" }}): {{ latest.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}

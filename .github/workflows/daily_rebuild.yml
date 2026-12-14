@@ -1,0 +1,21 @@
+name: Daily site rebuild
+
+# Rebuilds GitHub Pages every morning so date-driven labels
+# (e.g. "(upcoming)" on talks) update without a push.
+on:
+  schedule:
+    - cron: '30 11 * * *'   # 11:30 UTC daily
+  workflow_dispatch:
+
+permissions:
+  pages: write
+  contents: read
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
