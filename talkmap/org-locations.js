@@ -223,5 +223,10 @@ var addressPoints = [
     "The Ovarian Reserve of Primordial Follicles.<br />Rutgers University Department of Genetics Seminar Series; Piscataway, NJ, USA (2026)",
     40.5464326,
     -74.4660542
+  ],
+  [
+    "Modeling the ovarian reserve: “slow” vs. “boost” strategies<br />Age1 Women's Longevity Summit; Salesforce Tower, San Francisco, CA, USA (2026)",
+    37.7897744,
+    -122.3969321
   ]
 ];
