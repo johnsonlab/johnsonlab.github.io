@@ -1,0 +1,7 @@
+{% assign latest = site.data.news | first %}
+{% if latest %}
+<div style="border:1px solid #c9d3dd;border-left:4px solid #b8860b;background:rgba(184,134,11,0.07);padding:0.6em 1em;margin:0 0 {{ include.gap | default: '1.2em' }} 0;">
+<strong>UP TO THE MINUTE</strong> &middot; {{ latest.date | date: "%B %-d, %Y" }}<br>
+{{ latest.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}
+</div>
+{% endif %}

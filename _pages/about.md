@@ -9,6 +9,8 @@ redirect_from:
   - /about.html
 ---
 
+{% include news-box.html gap="0.5cm" %}
+
 <h1 class="page__title">Understanding Ovarian Function over the Life Course</h1>
 
 <figure style="margin:0 0 0.5em 0;">
@@ -17,8 +19,6 @@ redirect_from:
 </figure>
 
 <hr style="border:0;border-top:1px solid #ccc;margin:0.75em 0 1.5em 0;">
-
-<div style="text-align:center;">{% include news-latest.html %}</div>
 
 <p style="text-align:center;font-weight:bold;"><a href="{{ '/publications/' | relative_url }}#whats-new">CHECK OUT WHAT'S NEW</a></p>
 

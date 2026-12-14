@@ -1,13 +1,7 @@
-{% assign latest = site.data.news | first %}
-{% if latest %}
-<div style="border:1px solid #c9d3dd;border-left:4px solid #b8860b;background:rgba(184,134,11,0.07);padding:0.6em 1em;margin:0 0 1.2em 0;">
-<strong>UP TO THE MINUTE</strong> &middot; {{ latest.date | date: "%B %-d, %Y" }}<br>
-{{ latest.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}
-</div>
+{% include news-box.html %}
 {% assign earlier = site.data.news | slice: 1, 9 %}
 {% if earlier.size > 0 %}
 <ul style="margin-top:0;">
 {% for item in earlier %}<li><strong>{{ item.date | date: "%B %-d, %Y" }}.</strong> {{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
 {% endfor %}</ul>
-{% endif %}
 {% endif %}
