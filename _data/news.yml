@@ -2,6 +2,8 @@
 # highlighted "Up to the Minute" block at the top of What's New (and as a
 # banner on the front page); the next 9 appear beneath it. Older items drop off.
 # Text is Markdown (links allowed). Keep dates as YYYY-MM-DD.
+- date: 2026-12-17
+  text: "Annika Smith presents her research update \"Reduction of Telescripting by U1 Knockdown Promotes Premature Polyadenylation of Genes Involved in Pro-growth Pathways\" in the CU-Anschutz Human Medical Genetics and Genomics Seminar Series, 1 PM."
 - date: 2026-12-14
   text: "Josh presents \"Modeling the ovarian reserve: 'slow' vs. 'boost' strategies\" at the Age1 Women's Longevity Summit (Salesforce Tower, San Francisco; 2-6 PM)."
 - date: 2026-12-07
