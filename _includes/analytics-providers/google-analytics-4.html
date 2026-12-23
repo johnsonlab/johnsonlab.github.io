@@ -1,8 +1,30 @@
-<script async src="https://www.googletagmanager.com/gtag/js?id={{site.analytics.google.tracking_id}}"></script>
+{% comment %}
+  Bot screening: GA loads only for a browser that is not flagged as automated
+  (navigator.webdriver) AND only after the first sign of a human (mouse move,
+  scroll, key press, touch or click). Crawlers and headless scrapers that never
+  interact are therefore not counted.
+{% endcomment %}
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', '{{site.analytics.google.tracking_id}}');
+  (function () {
+    if (navigator.webdriver) { return; }
+    var id = '{{ site.analytics.google.tracking_id }}';
+    var started = false;
+    var events = ['mousemove', 'scroll', 'keydown', 'touchstart', 'click'];
+    function start() {
+      if (started) { return; }
+      started = true;
+      events.forEach(function (e) { window.removeEventListener(e, start, true); });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', id);
+    }
+    events.forEach(function (e) {
+      window.addEventListener(e, start, { capture: true, passive: true });
+    });
+  })();
 </script>
